@@ -9,6 +9,23 @@
 ############################################################
 
 
+
+
+####################################################
+####################################################
+### Zone critique Simulation/réelle ###
+####################################################
+# $true  = Simulation uniquement
+# $false = Desactivation et deplacement reels
+$Simulation = $true
+###################################################
+###################################################
+
+
+
+
+
+
 # ==========================================================
 # VARIABLES A MODIFIER
 # ==========================================================
@@ -19,9 +36,7 @@ $CSVFile = "C:\Users\nmaertens\Documents\Unlogged_Computers_6_months.csv"
 # OU dans laquelle deplacer les ordinateurs desactives
 $OUcibleDesacComputers = "OU=SEC- Ordinateurs désactivés,OU=Ordinateurs,DC=spiservices,DC=fr"
 
-# $true  = Simulation uniquement
-# $false = Desactivation et deplacement reels
-$Simulation = $false
+
 
 
 # ==========================================================
