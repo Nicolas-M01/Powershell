@@ -1,7 +1,7 @@
 
 <#
 .SYNOPSIS
-    Création automatique des dossiers personnels des utilisateurs Active Directory.
+    Création automatique des dossiers personnels des utilisateurs Active Directory sur un SRV-FILE.
 
 .DESCRIPTION
     Ce script :
